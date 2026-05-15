@@ -36,7 +36,7 @@ def push_to_github(repo_name, app_code):
         "git add .",
         'git commit -m "Initial commit"',
         "git branch -M main",
-        f"git remote add origin https://github.com/YOUR_USERNAME/{repo_name}.git",
+        f"git remote add origin https://github.com/23jmo/{repo_name}.git",
         "git push -u origin main"
     ]
 
